@@ -1,0 +1,16 @@
+# Étape 1 — génération des pièces CAO
+numpy
+trimesh
+manifold3d      # moteur booléen de trimesh (percer, coller)
+cadquery        # CAO paramétrique ; si l'installation échoue, enlever cette ligne
+
+# Étape 3 — modèle IA (PointNet) sur CPU
+# PyTorch version CPU : plus léger (pas de CUDA). L'index ci-dessous fournit ces versions.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+scikit-learn    # séparation train/test, matrice de confusion
+
+# Étape 4 — Edge AI : export ONNX, quantification INT8, benchmark
+onnx            # format standard d'échange de modèles
+onnxscript      # utilisé par torch.onnx.export pour écrire le fichier ONNX
+onnxruntime     # moteur d'inférence léger (CPU) + outils de quantification

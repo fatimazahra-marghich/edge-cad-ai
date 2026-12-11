@@ -1,0 +1,22 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données générées (trop lourdes pour GitHub) : on les recrée avec les scripts
+# (quelques exemples seront mis dans un dossier examples/, qui lui est poussé)
+data/
+
+# Modèles entraînés / exportés
+*.pt
+*.pth
+*.onnx
+
+# Fichiers personnels / assistant IA (restent sur le PC)
+CLAUDE.md
+.claude/
+
+# Éditeur / système
+.vscode/
+.DS_Store
+Thumbs.db

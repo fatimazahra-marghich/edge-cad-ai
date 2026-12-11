@@ -1,0 +1,39 @@
+{
+  "accuracy_test": 1.0,
+  "n_test": 120,
+  "epochs": 30,
+  "duree_s": 127.1,
+  "n_params": 76164,
+  "classes": [
+    "cube_perce",
+    "cylindre",
+    "equerre",
+    "plaque_trous"
+  ],
+  "confusion_matrix": [
+    [
+      30,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      30,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      30,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      30
+    ]
+  ]
+}

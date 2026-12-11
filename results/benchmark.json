@@ -1,0 +1,34 @@
+{
+  "machine": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "threads": 1,
+  "repeat": 10,
+  "resultats": [
+    {
+      "version": "PyTorch FP32",
+      "taille_mo": 0.319,
+      "temps_moyen_ms": 2.886,
+      "temps_median_ms": 2.699,
+      "accuracy": 1.0,
+      "correct": 120,
+      "n_test": 120
+    },
+    {
+      "version": "ONNX FP32",
+      "taille_mo": 0.317,
+      "temps_moyen_ms": 1.196,
+      "temps_median_ms": 1.106,
+      "accuracy": 1.0,
+      "correct": 120,
+      "n_test": 120
+    },
+    {
+      "version": "ONNX INT8",
+      "taille_mo": 0.102,
+      "temps_moyen_ms": 1.081,
+      "temps_median_ms": 0.905,
+      "accuracy": 1.0,
+      "correct": 120,
+      "n_test": 120
+    }
+  ]
+}
